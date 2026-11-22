@@ -23,13 +23,11 @@ TTT=[[None]*3,[None]*3,[None]*3]
 pg.init()
 fps=30
 CLOCK=pg.time.Clock()
-screen = pg.display.set_mode((width, height + 100), 0, 32)
+screen=pg.display.set_mode((width,height+100),0,32)
 pg.display.set_caption("Tic Tac Toe")
-
 
 def get_asset_path(filename):
     return os.path.join(BASE_DIR, filename)
-
 
 # Load images (with fallback checks)
 opening_path = get_asset_path('tic tac opening.png')

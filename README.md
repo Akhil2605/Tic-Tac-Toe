@@ -7,7 +7,6 @@ A classic Tic Tac Toe game developed using Python and Pygame.
 - Two-player gameplay (X and O)
 - Mouse-based controls
 - Automatic turn switching
-- Win and draw detection
 
 ## 🛠️ Technologies Used
 - Python
