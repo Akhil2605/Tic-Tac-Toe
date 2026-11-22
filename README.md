@@ -12,10 +12,6 @@ A classic Tic Tac Toe game developed using Python and Pygame.
 - Python
 - Pygame
 
-## 🚀 Installation
-
-Install Python, then install Pygame:
-
 ```bash
 pip install pygame
 ```
