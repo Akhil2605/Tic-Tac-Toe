@@ -30,7 +30,7 @@ python tictactoe.py
 5. The game detects a draw when all cells are filled without a winner.
 
 ## 📚 Learning Reference
-[TechVidvan – Python Tic Tac Toe Game](https://techvidvan.com/tutorials/python-game
+[TechVidvan – Python Tic Tac Toe Game]
 
 ## 👨‍💻 Author
 Akhil B
